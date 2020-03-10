@@ -16,3 +16,10 @@
 
 [How to Develop and Implement a Security Master Plan](http://amzn.to/2wn5JW9)
 
+[Ransomware: Defending Against Digital Extortion](http://amzn.to/2fnBdaB)
+
+[Offensive Countermeasures: The Art of Active Defense](http://amzn.to/2vItFWF)
+
+[Security Metrics: Replacing Fear, Uncertainty, and Doubt](http://amzn.to/2fn5hD7)
+
+	
