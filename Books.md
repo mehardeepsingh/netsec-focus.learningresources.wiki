@@ -22,4 +22,6 @@
 
 [Security Metrics: Replacing Fear, Uncertainty, and Doubt](http://amzn.to/2fn5hD7)
 
-	
+[Windows Internals Part 1-7th Edition](https://www.amazon.com/Windows-Internals-Part-architecture-management/dp/0735684189/ref=asc_df_0735684189/?tag=hyprod-20&linkCode=df0&hvadid=312060980065&hvpos=1o1&hvnetw=g&hvrand=394787811492236502&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9008123&hvtargid=pla-347567730684&psc=1)
+
+## Network
