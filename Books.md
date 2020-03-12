@@ -44,3 +44,6 @@
 
 [RTFM: Red Team Field Manual](http://amzn.to/2vIujDB)
 
+##Bash
+
+(https://www.amazon.com/Linux-Command-Line-Complete-Introduction/dp/1593273894)
