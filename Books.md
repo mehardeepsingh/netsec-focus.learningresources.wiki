@@ -148,10 +148,20 @@
 
 [An Introduction to Mathematical Cryptography](http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.182.9999)
 
-[]()
+[Cryptography Engineering - Niels Ferguson](http://amzn.to/2wnJoYf)
 
-[]()
+[Everyday Cryptography - Keith Martin](https://global.oup.com/academic/product/everyday-cryptography-9780199695591?cc=us&lang=en&)
 
-[]()
+[Cryptography and Network Security Principles - William Stallings](http://amzn.to/2hDxuqc)
 
-[]()
+[Practical Cryptograph - Niels Ferguson](http://amzn.to/2vf2fot)
+
+## Lists
+
+[SANS Recommend Security Books](https://www.sans.edu/cyber-research/book-reviews/article/security-books-best)
+
+## History
+
+[GCHQ - Richard Aldrich](http://amzn.to/2uiNAeO)
+
+[The Code Book - Simon Singh](http://simonsingh.net/books/the-code-book/)
